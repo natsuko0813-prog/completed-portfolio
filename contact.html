@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>the next page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Noto+Serif+JP:wght@200..900&family=Noto+Serif+Tamil:ital,wght@0,100..900;1,100..900&family=Zen+Kaku+Gothic+New&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/style.css"/>
+</head>
+<body>
+     <header id="header">
+     <div class="header">
+     <h1 class="logo">
+        <a href="./index.html">
+             <picture>
+            <source  srcset="./image/logo-2.svg" media="(max-width:768px)">     
+            <img src="./image/logo-1.svg" art="ロゴ1"/>
+            </picture>
+        </a>
+     </h1>
+     <nav class="header_nav_pc">
+                        <ul>
+            <li><a href="./index.html#concept">
+                <span class="en">Concept</span>
+                <span class="jp">コンセプト</span></a></li>
+            <li><a href="about.html" >
+                <span class="en">About</span>
+                <span class="jp">私について</span></a></li>
+            <li><a href="index.html#service">
+                <span class="en">Service</span>
+                <span class="jp">サービス</span></a></li>
+            <li><a href="archive.html">
+                <span class="en">My Works</span>
+                <span class="jp">実績</span></a></li>
+            <li><a href="contact.html">
+                <span class="en">Contact</span>
+                <span class="jp">お問合せ</span></a></li>
+        </ul>
+     
+     </nav>
+     </div>
+     <div class="humburger">
+        <span></span>
+     </div>
+      <nav class="header_nav_sp">
+        <div class="humburger-box">
+        <ul class="humburger-menu">
+            <li><a href="#concept">
+                <span class="en">Concept</span>
+                <span class="jp">コンセプト</span></a></li>
+            <li><a href="about.html" >
+                <span class="en">About</span>
+                <span class="jp">私について</span></a></li>
+            <li><a href="#service">
+                <span class="en">Service</span>
+                <span class="jp">サービス</span></a></li>
+            <li><a href="archive.html">
+                <span class="en">My Works</span>
+                <span class="jp">実績</span></a></li>
+            <li><a href="contact.html">
+                <span class="en">Contact</span>
+                <span class="jp">お問合せ</span></a></li>
+        </ul>
+        </div>
+        </nav>
+     </header>
+
+     <section class="Contact">
+        <h2 class="sub-tytle">Let’s Turn the Next Page</h2>
+        <p class="Contact-main-text">もしこの先の人生の1ページを一緒につくれたらとても嬉しく思います。<br>
+            ご相談やご依頼など、お気軽にご連絡ください。<br>あなたの人生のNext pageが素敵なものになりますように…</p>
+        <ul class="contact-box">
+            <li class="contact-box-1">
+                <p class="contact-text-1">お名前（必須）</p>
+                <p class="contact-text-2">デザイン太郎</p>
+            </li>
+            <li class="contact-box-2">
+                <p class="contact-text-1">メールアドレス（必須）</p>
+                <p class="contact-text-2">xxxxxxx@example.com</p>
+            </li>
+            <li class="contact-box-3">
+                <p class="contact-text-1">お問合せ内容（必須）</p>
+                <p class="contact-text-3">お問合せ</p>
+            </li>
+        </ul>
+         <div class="botton-contact-box">
+            <a href="thanks.html">
+            <span class="botton-text">Send Your Story
+            <span class="allow"></span></span>
+            </a>
+            </div>
+     </section>
+
+    <footer class="footer">
+            <ul class="footer-text">
+                         <li>
+                <a href="index.html#connept">
+                <p class="futter-text-1">Concept-</p><p class="futter-text-2">コンセプト</p></a>
+                </li>
+                <li>
+                    <a href="about.html">
+                    <p class="futter-text-1">About-</p><p class="futter-text-2">私について</p></a>
+                </li>
+                <li>
+                    <a href="index.html#service">
+                    <p class="futter-text-1">Service-</p><p class="futter-text-2">サービス</p></a>
+                </li>
+                <li>
+                    <a href="archive.html">
+                    <p class="futter-text-1">My Works-</p><p class="futter-text-2">実績</p></a>
+                </li>
+                <li>
+                    <a href="contact.html">
+                    <p class="futter-text-1">Contact-</p><p class="futter-text-2">お問合せ</p></a>
+                </li>
+            </ul> 
+            <div class="copyright">
+                 <p class="copyright-text">©THE NEXT PAGE 202607</p>
+            </div>
+    </footer>
+
+          <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+     <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    
+    <script>
+        $(function(){
+            $(".humburger").click(function(){
+                $(".humburger").toggleClass("open");
+                $(".header_nav_sp").fadeToggle();
+            })});
+    </script>
+</body>
+</html>
